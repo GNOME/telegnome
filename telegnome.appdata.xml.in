@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  Copyright (C) 2016 Colin Watson <cjwatson@debian.org>
+  Copyright (C) 2016-2026 Colin Watson <cjwatson@debian.org>
 
   Permission is hereby granted, free of charge, to any person obtaining a
   copy of this software and associated documentation files (the "Software"),
@@ -43,6 +43,13 @@
   </provides>
 
   <releases>
+    <release version="0.3.8" date="2026-11-07">
+      <description>
+        <ul>
+          <li>Update Televideo RAI (Italia) URLs.</li>
+        </ul>
+      </description>
+    </release>
     <release version="0.3.7" date="2025-03-28">
       <description>
         <ul>
