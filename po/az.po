@@ -1,177 +1,320 @@
 # SOME DESCRIPTIVE TITLE.
-# Copyright (C) YEAR Free Software Foundation, Inc.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#  Vasif İsmayıloğlu MD <azerb_linux@hotmail.com>, 2001.
+# Ramal Rahimov <jhonaluman@gmail.com>, 2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: telegnome 0.0.10\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2009-04-28 23:40+0100\n"
-"PO-Revision-Date: 2001-11-25 21:39GMT+0200\n"
-"Last-Translator: Vasif İsmayıloğlu MD <azerb_linux@hotmail.com>\n"
-"Language-Team: Azerbaijani Turkic <linuxaz@azerimail.net>\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/telegnome/issues\n"
+"POT-Creation-Date: 2026-11-07 21:34+0000\n"
+"PO-Revision-Date: 2026-12-26 04:00+0300\n"
+"Last-Translator: Ramal Rahimov <jhonaluman@gmail.com>\n"
+"Language-Team: Azerbaijan Linux Community <https://azelinux.com>\n"
 "Language: az\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: KBabel 0.9.5\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#. the app
-#: ../src/gui.c:71
-msgid "TeleGNOME: Teletext for GNOME"
-msgstr "TeleGNOME: GNOME üçün Teletekst"
+#: data/org.gnome.telegnome.gschema.xml:5
+msgid "Legacy migration complete"
+msgstr "Köhnə tənzimləmələrin köçürülməsi tamamlandı"
 
-#: ../src/gui.c:263
-msgid "Page:"
-msgstr "Səhifə:"
+#: data/org.gnome.telegnome.gschema.xml:6
+msgid ""
+"Set internally to true to indicate that TeleGNOME has checked for legacy "
+"gnome-config settings and migrated any that existed."
+msgstr ""
+"TeleGNOME-un köhnə gnome-config tənzimləmələrini yoxladığını və mövcud "
+"olanları köçürdüyünü bildirmək üçün daxildə true təyin edilir."
 
-#: ../src/gui.c:268
-msgid "Page number"
-msgstr "Səhifə sırası"
+#: data/org.gnome.telegnome.gschema.xml:10
+msgid "Channel children"
+msgstr "Alt kanallar"
 
-#: ../src/gui.c:276
-msgid "Go To Page"
-msgstr "Səhifəyə Get"
+#: data/org.gnome.telegnome.gschema.xml:11
+msgid ""
+"List of channel IDs. Each channel folder uses the "
+"org.gnome.telegnome.channel schema."
+msgstr ""
+"Kanal identifikatorlarının siyahısı. Hər kanal qovluğu "
+"org.gnome.telegnome.channel sxemindən istifadə edir."
 
-#: ../src/gui.c:282
-msgid "Get Previous Page"
-msgstr "Əvvəlki Səhifəyə Get"
+#: data/org.gnome.telegnome.gschema.xml:15
+msgid "Current channel"
+msgstr "Cari kanal"
 
-#: ../src/gui.c:288
-msgid "Get Next Page"
-msgstr "Sonrakı Səhifəyə Get"
+#: data/org.gnome.telegnome.gschema.xml:16
+msgid "ID of current channel."
+msgstr "Cari kanalın identifikatoru."
 
-#: ../src/gui.c:294
-msgid "Go to the home page"
-msgstr "Ev səhifəsinə Get"
+#: data/org.gnome.telegnome.gschema.xml:20
+msgid "Zoom factor"
+msgstr "Miqyas əmsalı"
 
-#: ../src/gui.c:304
-msgid "Toggles auto-paging"
-msgstr "Avtomatik səhifələməni açar"
+#: data/org.gnome.telegnome.gschema.xml:21
+msgid "Page zoom factor. Larger numbers produce larger text."
+msgstr "Səhifənin miqyas əmsalı. Daha böyük ədədlər daha iri mətn yaradır."
 
-#: ../src/gui.c:387 ../src/prefs.c:96
-msgid "Channels"
-msgstr "Kanallar"
+#: data/org.gnome.telegnome.gschema.xml:25
+msgid "Automatically switch page at periodic intervals"
+msgstr "Dövri intervallarla səhifəni avtomatik dəyiş"
 
-#: ../src/gui.c:400
+#: data/org.gnome.telegnome.gschema.xml:26
+msgid "The frequency of paging is controlled by the \"paging-interval\" key."
+msgstr "Səhifələmə tezliyi \"paging-interval\" açarı ilə idarə olunur."
+
+#: data/org.gnome.telegnome.gschema.xml:30 src/prefs.ui:164
+msgid "Paging interval"
+msgstr "Səhifələmə intervalı"
+
+#: data/org.gnome.telegnome.gschema.xml:31 src/prefs.ui:165
+msgid "Specifies the interval for the auto-pager, in milliseconds."
+msgstr "Avtomatik səhifələyicinin intervalını millisaniyə ilə təyin edir."
+
+#: data/org.gnome.telegnome.gschema.xml:35
+msgid "Current page number"
+msgstr "Cari səhifə nömrəsi"
+
+#: data/org.gnome.telegnome.gschema.xml:39
+msgid "Current subpage number"
+msgstr "Cari alt səhifə nömrəsi"
+
+#: data/org.gnome.telegnome.gschema.xml:45
+msgid "Channel name"
+msgstr "Kanalın adı"
+
+#: data/org.gnome.telegnome.gschema.xml:49
+msgid "Channel description"
+msgstr "Kanalın təsviri"
+
+#: data/org.gnome.telegnome.gschema.xml:53 src/prefs.ui:264
+msgid "Page URL"
+msgstr "Səhifə URL-i"
+
+#: data/org.gnome.telegnome.gschema.xml:54
+msgid ""
+"URL pattern for pages. Must contain one C format string substitution "
+"accepting an int (e.g. %d), for the page number."
+msgstr ""
+"Səhifələr üçün URL nümunəsi. Səhifə nömrəsi üçün tam ədəd qəbul edən bir C "
+"format sətri əvəzləməsi (məsələn, %d) olmalıdır."
+
+#: data/org.gnome.telegnome.gschema.xml:58 src/prefs.ui:282
+msgid "Subpage URL"
+msgstr "Alt səhifə URL-i"
+
+#: data/org.gnome.telegnome.gschema.xml:59
+msgid ""
+"URL pattern for subpages. Must contain two C format string substitution "
+"accepting ints (e.g. %d), for the page and subpage numbers respectively."
+msgstr ""
+"Alt səhifələr üçün URL nümunəsi. Müvafiq olaraq səhifə və alt səhifə "
+"nömrələri üçün tam ədədlər qəbul edən iki C format sətri əvəzləməsi "
+"(məsələn, %d) olmalıdır."
+
+#: data/org.gnome.telegnome.gschema.xml:63
+msgid "Country code"
+msgstr "Ölkə kodu"
+
+#: src/gui.vala:172
 #, c-format
 msgid "TeleGNOME: %s (%s)"
 msgstr "TeleGNOME: %s (%s)"
 
-#: ../src/gui.c:551
-#, fuzzy
-msgid "Teletext for GNOME"
-msgstr "TeleGNOME: GNOME üçün Teletekst"
-
-#: ../src/gui.c:552
-msgid "GNU General Public License, version 2 or later"
-msgstr ""
-
-#: ../src/gui.c:555
-msgid "translator-credits"
-msgstr ""
-
-#: ../src/gui.c:616
-msgid "Error in page entry"
-msgstr "Səhifə girişində xəta"
-
-#: ../src/prefs.c:91
-msgid "TeleGNOME: Preferences"
-msgstr "TeleGNOME: Xassələr"
-
-#: ../src/prefs.c:101
-msgid "Misc"
-msgstr "Qarışıq"
-
-#: ../src/prefs.c:163
-msgid "Paging interval"
-msgstr "Səhifələmə müddəti"
-
-#: ../src/prefs.c:164
-msgid "Specifies the interval for the auto-pager, in milliseconds."
-msgstr "Avtomatik səhifələyici üçün müddəti bildirər, millisaniyələrlə."
-
-#: ../src/prefs.c:174
-msgid "Proxy server"
-msgstr "Vəkil verici"
-
-#: ../src/prefs.c:183
-msgid "Miscellaneous"
-msgstr "Qarışıq"
-
-#: ../src/prefs.c:198 ../src/prefs.c:318
-msgid "Country"
-msgstr "Ölkə"
-
-#: ../src/prefs.c:198 ../src/prefs.c:286
-msgid "Name"
-msgstr "Ad"
-
-#. move up button
-#: ../src/prefs.c:226
-msgid "Move up"
-msgstr "Yuxarı daşı"
-
-#. move down button
-#: ../src/prefs.c:231
-msgid "Move down"
-msgstr "Aşağı daşı"
-
-#. add button
-#: ../src/prefs.c:236
-msgid "Add..."
-msgstr "Əlavə Et..."
-
-#. delete button
-#: ../src/prefs.c:242
-msgid "Delete"
-msgstr "Sil"
-
-#. edit buton
-#: ../src/prefs.c:248
-msgid "Edit"
-msgstr "Düzəlt"
-
-#: ../src/prefs.c:276
-msgid "New/Edit Channel"
-msgstr "Yeni/Kanalı Düzəlt"
-
-#: ../src/prefs.c:294
-msgid "Description"
-msgstr "İzahat"
-
-#: ../src/prefs.c:302
-msgid "Page url"
-msgstr "Səhifə url"
-
-#: ../src/prefs.c:310
-msgid "Subpage url"
-msgstr "Alt səhifə url"
-
-#: ../src/prefs.c:326
-msgid "Channel Information"
-msgstr "Kanal Məlumatı"
-
-#: ../src/view.c:115
+#: src/gui.vala:380
 msgid "Web server error: Wrong page number?"
-msgstr "Veb verici xətası: Səhv səhifə sayısı?"
+msgstr "Veb server xətası: Səhifə nömrəsi yanlışdır?"
 
-#: ../src/view.c:134
+#: src/gui.vala:393
 msgid "Error making HTTP connection"
-msgstr "HTTP bağlantı yaratma xətası"
+msgstr "HTTP bağlantısı qurularkən xəta baş verdi"
 
-#: ../src/view.c:137
+#: src/gui.vala:396
 msgid "Internal error in HTTP query code"
 msgstr "HTTP sorğu kodunda daxili xəta"
 
-#: ../telegnome.desktop.in.h:1
-#, fuzzy
-msgid "TeleGNOME"
-msgstr "TeleGNOME: %s (%s)"
+#: src/gui.vala:515
+msgid "Error in page entry"
+msgstr "Səhifə daxiletməsində xəta"
 
-#: ../telegnome.desktop.in.h:2
+#: src/menus.ui:24
+msgid "_File"
+msgstr "_Fayl"
+
+#: src/menus.ui:26
+msgid "_Quit"
+msgstr "_Çıx"
+
+#: src/menus.ui:32
+msgid "_Settings"
+msgstr "_Tənzimləmələr"
+
+#: src/menus.ui:34
+msgid "_Preferences"
+msgstr "_Seçimlər"
+
+#: src/menus.ui:39
+msgid "_Channels"
+msgstr "_Kanallar"
+
+#: src/menus.ui:42
+msgid "_Help"
+msgstr "_Kömək"
+
+#: src/menus.ui:44
+msgid "_Contents"
+msgstr "_Mündəricat"
+
+#: src/menus.ui:49
+msgid "_About"
+msgstr "_Haqqında"
+
+#: src/prefs.ui:40
+msgid "TeleGNOME: Preferences"
+msgstr "TeleGNOME: Seçimlər"
+
+#: src/prefs.ui:61 src/prefs.ui:300
+msgid "Country"
+msgstr "Ölkə"
+
+#: src/prefs.ui:72 src/prefs.ui:228
+msgid "Name"
+msgstr "Ad"
+
+#: src/prefs.ui:100
+msgid "Move up"
+msgstr "Yuxarı köçür"
+
+#: src/prefs.ui:109
+msgid "Move down"
+msgstr "Aşağı köçür"
+
+#: src/prefs.ui:118
+msgid "Add..."
+msgstr "Əlavə et…"
+
+#: src/prefs.ui:127
+msgid "Delete"
+msgstr "Sil"
+
+#: src/prefs.ui:136
+msgid "Edit"
+msgstr "Redaktə et"
+
+#: src/prefs.ui:154
+msgid "Channels"
+msgstr "Kanallar"
+
+#: src/prefs.ui:186
+msgid "Miscellaneous"
+msgstr "Müxtəlif"
+
+#: src/prefs.ui:195 src/prefs.ui:324
+msgid "_Cancel"
+msgstr "İ_mtina et"
+
+#: src/prefs.ui:201 src/prefs.ui:330
+msgid "_OK"
+msgstr "_Oldu"
+
+#: src/prefs.ui:212
+msgid "New/Edit Channel"
+msgstr "Yeni kanal/kanalı redaktə et"
+
+#: src/prefs.ui:220
+msgid "Channel Information"
+msgstr "Kanal məlumatları"
+
+#: src/prefs.ui:246
+msgid "Description"
+msgstr "Təsvir"
+
+#: src/telegnome.ui:23
+msgid "TeleGNOME: Teletext for GNOME"
+msgstr "TeleGNOME: GNOME üçün Teletekst"
+
+#: src/telegnome.ui:35
+msgid "Page:"
+msgstr "Səhifə:"
+
+#: src/telegnome.ui:47
+msgid "Page number"
+msgstr "Səhifə nömrəsi"
+
+#: src/telegnome.ui:61
+msgid "_Jump to"
+msgstr "_Keç"
+
+#: src/telegnome.ui:63
+msgid "Go To Page"
+msgstr "Səhifəyə keç"
+
+#: src/telegnome.ui:68
+msgid "_Back"
+msgstr "_Geri"
+
+#: src/telegnome.ui:70
+msgid "Get Previous Page"
+msgstr "Əvvəlki səhifəni al"
+
+#: src/telegnome.ui:75
+msgid "_Forward"
+msgstr "İ_rəli"
+
+#: src/telegnome.ui:77
+msgid "Get Next Page"
+msgstr "Növbəti səhifəni al"
+
+#: src/telegnome.ui:82
+msgid "_Home"
+msgstr "_Ev"
+
+#: src/telegnome.ui:84
+msgid "Go to the home page"
+msgstr "Əsas səhifəyə keç"
+
+#: src/telegnome.ui:89
+msgid "_Play"
+msgstr "_Oynat"
+
+#: src/telegnome.ui:91
+msgid "Toggles auto-paging"
+msgstr "Avtomatik səhifələməni açıb-bağlayır"
+
+#: src/telegnome.ui:145 telegnome.appdata.xml.in:27 telegnome.desktop.in:2
+msgid "TeleGNOME"
+msgstr "TeleGNOME"
+
+#: src/telegnome.ui:147
+msgid "Teletext for GNOME"
+msgstr "GNOME üçün Teletekst"
+
+#: src/telegnome.ui:148
+msgid "GNU General Public License, version 2 or later"
+msgstr "GNU Ümumi İctimai Lisenziyası, 2-ci versiya və ya daha sonrası"
+
+#: src/telegnome.ui:154
+msgid "translator-credits"
+msgstr "Ramal Rahimov <jhonaluman@gmail.com>"
+
+#: telegnome.appdata.xml.in:28 telegnome.desktop.in:3
 msgid "Viewer for Teletext pages"
+msgstr "Teletekst səhifələri üçün göstərici"
+
+#: telegnome.appdata.xml.in:31
+msgid ""
+"TeleGNOME is a program to display teletext pages over the internet, based on"
+" image feeds from a variety of broadcasters."
 msgstr ""
+"TeleGNOME müxtəlif yayımçıların şəkil axınlarına əsaslanaraq teletekst "
+"səhifələrini İnternet üzərindən göstərən proqramdır."
+
+#~ msgid "Misc"
+#~ msgstr "Qarışıq"
+
+#~ msgid "Proxy server"
+#~ msgstr "Vəkil verici"
 
 #~ msgid ""
 #~ "Teletext for GNOME\n"
